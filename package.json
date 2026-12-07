@@ -107,5 +107,8 @@
       "./node_modules/.bin/eslint --fix",
       "npm run prettier"
     ]
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.1"
   }
 }
